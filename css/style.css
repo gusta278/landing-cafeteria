@@ -1,0 +1,197 @@
+/* ===== Cores ===== */
+:root {
+  --marrom: #3b2618;
+  --caramelo: #c8823c;
+  --creme: #f8f1e7;
+  --branco: #ffffff;
+}
+
+/* ===== Básico ===== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--marrom);
+  background: var(--creme);
+}
+
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h1, h2 {
+  margin-bottom: 15px;
+}
+
+/* ===== Botão ===== */
+.botao {
+  display: inline-block;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: var(--caramelo);
+  color: var(--branco);
+  font-size: 1rem;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background: var(--marrom);
+}
+
+/* ===== Cabeçalho ===== */
+.header {
+  position: sticky;
+  top: 0;
+  background: var(--marrom);
+}
+
+.header-conteudo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 15px 0;
+}
+
+.logo {
+  color: var(--branco);
+  font-size: 1.3rem;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu-botao {
+  background: none;
+  border: none;
+  color: var(--branco);
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+
+/* No celular o menu começa escondido */
+.menu {
+  display: none;
+  width: 100%;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 15px;
+}
+
+/* O JavaScript coloca a classe "aberto" para mostrar o menu */
+.menu.aberto {
+  display: flex;
+}
+
+.menu a {
+  color: var(--branco);
+  text-decoration: none;
+}
+
+.menu a:hover {
+  color: var(--caramelo);
+}
+
+/* ===== Início ===== */
+.hero {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 2rem;
+}
+
+.hero p {
+  margin-bottom: 25px;
+}
+
+/* ===== Seções ===== */
+.secao {
+  padding: 60px 0;
+}
+
+.secao-clara {
+  background: #efe3d3;
+}
+
+/* ===== Cardápio ===== */
+.cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.card {
+  background: var(--branco);
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.preco {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: var(--caramelo);
+}
+
+/* ===== Formulário ===== */
+.formulario {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 500px;
+  margin-top: 20px;
+}
+
+.formulario input,
+.formulario textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1rem;
+  font-family: inherit;
+}
+
+/* ===== Rodapé ===== */
+.rodape {
+  padding: 20px 0;
+  background: var(--marrom);
+  color: var(--branco);
+  text-align: center;
+}
+
+/* ===== Telas maiores (computador) ===== */
+@media (min-width: 768px) {
+  .menu-botao {
+    display: none;
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    gap: 25px;
+    padding-top: 0;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

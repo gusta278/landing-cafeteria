@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grão &amp; Brasa | Cafeteria Artesanal</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header class="header">
+    <div class="container header-conteudo">
+      <a href="#inicio" class="logo">☕ Grão &amp; Brasa</a>
+
+      <button class="menu-botao" id="menuBotao">☰</button>
+
+      <nav class="menu" id="menu">
+        <a href="#sobre">Sobre</a>
+        <a href="#cardapio">Cardápio</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Início -->
+  <section class="hero" id="inicio">
+    <div class="container">
+      <h1>Café de verdade, feito sem pressa.</h1>
+      <p>Grãos especiais torrados toda semana e preparados na hora.</p>
+      <a href="#cardapio" class="botao">Ver cardápio</a>
+    </div>
+  </section>
+
+  <!-- Sobre -->
+  <section class="secao" id="sobre">
+    <div class="container">
+      <h2>Sobre nós</h2>
+      <p>
+        A Grão &amp; Brasa é uma cafeteria artesanal. Compramos o café direto de pequenos
+        produtores, torramos em lotes pequenos e servimos cada xícara com carinho.
+      </p>
+    </div>
+  </section>
+
+  <!-- Cardápio -->
+  <section class="secao secao-clara" id="cardapio">
+    <div class="container">
+      <h2>Cardápio</h2>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Espresso</h3>
+          <p>Café forte com notas de chocolate.</p>
+          <span class="preco">R$ 7,00</span>
+        </div>
+        <div class="card">
+          <h3>Cappuccino</h3>
+          <p>Espresso com leite vaporizado e cacau.</p>
+          <span class="preco">R$ 13,00</span>
+        </div>
+        <div class="card">
+          <h3>Bolo de fubá</h3>
+          <p>Receita caseira, servido morno.</p>
+          <span class="preco">R$ 11,00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="secao" id="contato">
+    <div class="container">
+      <h2>Contato</h2>
+      <p>Rua das Torras, 123 · Seg a sáb, das 7h às 19h</p>
+
+      <form class="formulario" id="formulario">
+        <input type="text" id="nome" placeholder="Seu nome">
+        <input type="email" id="email" placeholder="Seu e-mail">
+        <textarea id="mensagem" rows="4" placeholder="Sua mensagem"></textarea>
+        <button type="submit" class="botao">Enviar</button>
+        <p id="aviso"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer class="rodape">
+    <p>© 2026 Grão &amp; Brasa. Projeto acadêmico, marca fictícia.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
