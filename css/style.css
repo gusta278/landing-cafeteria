@@ -1,8 +1,10 @@
 /* ===== Cores ===== */
 :root {
   --marrom: #3b2618;
+  --marrom-claro: #6b4a35;
   --caramelo: #c8823c;
   --creme: #f8f1e7;
+  --bege: #efe3d3;
   --branco: #ffffff;
 }
 
@@ -19,48 +21,76 @@ html {
 }
 
 body {
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: "Poppins", Arial, sans-serif;
   line-height: 1.6;
   color: var(--marrom);
   background: var(--creme);
 }
 
+img {
+  max-width: 100%;
+  display: block;
+}
+
 .container {
   width: 90%;
-  max-width: 1000px;
+  max-width: 1100px;
   margin: 0 auto;
+}
+
+h1, h2, h3 {
+  font-family: "Playfair Display", Georgia, serif;
 }
 
 h1, h2 {
   margin-bottom: 15px;
 }
 
+h2 {
+  font-size: 1.8rem;
+}
+
+.titulo-centro {
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: var(--marrom-claro);
+  margin-bottom: 35px;
+}
+
 /* ===== Botão ===== */
 .botao {
   display: inline-block;
   padding: 12px 25px;
-  border: none;
+  border: 2px solid var(--caramelo);
   border-radius: 25px;
   background: var(--caramelo);
   color: var(--branco);
+  font-family: inherit;
   font-size: 1rem;
   text-decoration: none;
   cursor: pointer;
+  transition: 0.3s;
 }
 
 .botao:hover {
-  background: var(--marrom);
+  background: #a5662a;
+  border-color: #a5662a;
 }
 
 .botao-contorno {
   background: transparent;
-  border: 2px solid var(--marrom);
-  color: var(--marrom);
+  border-color: var(--branco);
   margin-left: 10px;
 }
 
 .botao-contorno:hover {
-  color: var(--branco);
+  background: var(--branco);
+  border-color: var(--branco);
+  color: var(--marrom);
 }
 
 .icone {
@@ -71,6 +101,7 @@ h1, h2 {
 .header {
   position: sticky;
   top: 0;
+  z-index: 10;
   background: var(--marrom);
 }
 
@@ -84,7 +115,8 @@ h1, h2 {
 
 .logo {
   color: var(--branco);
-  font-size: 1.3rem;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.4rem;
   font-weight: bold;
   text-decoration: none;
 }
@@ -122,63 +154,114 @@ h1, h2 {
 
 /* ===== Início ===== */
 .hero {
-  padding: 80px 0;
+  padding: 120px 0;
   text-align: center;
+  color: var(--branco);
+  /* o gradiente escuro em cima da foto deixa o texto mais fácil de ler */
+  background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("../img/hero.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-tag {
+  display: inline-block;
+  padding: 5px 15px;
+  margin-bottom: 15px;
+  border: 1px solid var(--caramelo);
+  border-radius: 20px;
+  color: var(--caramelo);
+  font-size: 0.9rem;
 }
 
 .hero h1 {
-  font-size: 2rem;
+  font-size: 2.3rem;
+  line-height: 1.2;
 }
 
 .hero p {
-  margin-bottom: 25px;
+  margin-bottom: 30px;
+  font-weight: 300;
+  font-size: 1.1rem;
 }
 
 /* ===== Seções ===== */
 .secao {
-  padding: 60px 0;
+  padding: 70px 0;
 }
 
 .secao-clara {
-  background: #efe3d3;
+  background: var(--bege);
+}
+
+.secao-escura {
+  background: var(--marrom);
+  color: var(--branco);
 }
 
 /* ===== Sobre ===== */
+.sobre {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 30px;
+  align-items: center;
+}
+
+.sobre-imagem {
+  border-radius: 10px;
+}
+
+.sobre-texto p {
+  margin-bottom: 15px;
+}
+
 .diferenciais {
   display: grid;
   grid-template-columns: 1fr;
   gap: 20px;
-  margin-top: 30px;
+  margin-top: 40px;
 }
 
 .diferencial {
   text-align: center;
-  padding: 20px;
+  padding: 25px;
+  background: var(--branco);
+  border-radius: 10px;
 }
 
 /* ===== Cardápio ===== */
 .cards {
   display: grid;
   grid-template-columns: 1fr;
-  gap: 20px;
-}
-
-.card:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  gap: 25px;
 }
 
 .card {
   background: var(--branco);
-  padding: 20px;
   border-radius: 10px;
+  overflow: hidden; /* faz a foto respeitar a borda arredondada */
   transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-texto {
+  padding: 20px;
 }
 
 .preco {
   display: block;
   margin-top: 10px;
-  font-weight: bold;
+  font-weight: 600;
+  font-size: 1.1rem;
   color: var(--caramelo);
 }
 
@@ -191,18 +274,24 @@ h1, h2 {
 
 .depoimento {
   background: var(--branco);
-  padding: 20px;
+  padding: 25px;
   border-left: 5px solid var(--caramelo);
   border-radius: 5px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.estrelas {
+  color: var(--caramelo);
+  font-size: 1.2rem;
 }
 
 .depoimento p {
   font-style: italic;
-  margin-bottom: 10px;
+  margin: 10px 0;
 }
 
-.depoimento span {
-  font-weight: bold;
+.cliente {
+  font-weight: 600;
 }
 
 /* ===== Contato ===== */
@@ -221,38 +310,41 @@ h1, h2 {
   display: flex;
   flex-direction: column;
   gap: 10px;
-  max-width: 500px;
-  margin-top: 20px;
 }
 
 .formulario input,
 .formulario textarea {
-  padding: 10px;
-  border: 1px solid #ccc;
+  padding: 12px;
+  border: none;
   border-radius: 5px;
   font-size: 1rem;
   font-family: inherit;
 }
 
 #aviso {
-  font-weight: bold;
+  font-weight: 600;
 }
 
 .erro {
-  color: red;
+  color: #ff8a80;
 }
 
 .sucesso {
-  color: green;
+  color: #a5d6a7;
 }
 
 /* ===== Rodapé ===== */
 .rodape {
-  padding: 20px 0;
-  background: var(--marrom);
+  padding: 25px 0;
+  background: #24170f;
   color: var(--branco);
   text-align: center;
   font-size: 0.9rem;
+}
+
+.creditos {
+  opacity: 0.6;
+  font-size: 0.8rem;
 }
 
 /* ===== Botão voltar ao topo ===== */
@@ -270,14 +362,52 @@ h1, h2 {
   color: var(--branco);
   font-size: 1.3rem;
   text-decoration: none;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
 }
 
 .topo.mostrar {
   display: block;
 }
 
-/* ===== Telas maiores (computador) ===== */
-@media (min-width: 768px) {
+/* =====================================
+   RESPONSIVIDADE
+   ===================================== */
+
+/* Celulares pequenos (até 400px) */
+@media (max-width: 400px) {
+  .hero {
+    padding: 80px 0;
+  }
+
+  .hero h1 {
+    font-size: 1.9rem;
+  }
+
+  /* os botões ficam um embaixo do outro */
+  .hero .botao {
+    display: block;
+    margin: 0 0 10px 0;
+  }
+
+  h2 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Tablets (a partir de 600px) */
+@media (min-width: 600px) {
+  .cards,
+  .depoimentos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+}
+
+/* Computador (a partir de 900px) */
+@media (min-width: 900px) {
   .menu-botao {
     display: none;
   }
@@ -290,8 +420,21 @@ h1, h2 {
     padding-top: 0;
   }
 
+  .hero {
+    padding: 180px 0;
+  }
+
   .hero h1 {
-    font-size: 3rem;
+    font-size: 3.5rem;
+  }
+
+  h2 {
+    font-size: 2.2rem;
+  }
+
+  .sobre {
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
   }
 
   .cards,
@@ -301,6 +444,8 @@ h1, h2 {
   }
 
   .contato {
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
   }
 }

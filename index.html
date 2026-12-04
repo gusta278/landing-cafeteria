@@ -4,6 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Grão &amp; Brasa | Cafeteria Artesanal</title>
+
+  <!-- Fontes do Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -27,6 +33,7 @@
   <!-- Início -->
   <section class="hero" id="inicio">
     <div class="container">
+      <span class="hero-tag">Cafeteria artesanal</span>
       <h1>Café de verdade, feito sem pressa.</h1>
       <p>Grãos especiais torrados toda semana e preparados na hora.</p>
       <a href="#cardapio" class="botao">Ver cardápio</a>
@@ -37,11 +44,21 @@
   <!-- Sobre -->
   <section class="secao" id="sobre">
     <div class="container">
-      <h2>Sobre nós</h2>
-      <p>
-        A Grão &amp; Brasa é uma cafeteria artesanal. Compramos o café direto de pequenos
-        produtores, torramos em lotes pequenos e servimos cada xícara com carinho.
-      </p>
+      <div class="sobre">
+        <img src="img/graos.jpg" alt="Grãos de café torrados" class="sobre-imagem">
+
+        <div class="sobre-texto">
+          <h2>Sobre nós</h2>
+          <p>
+            A Grão &amp; Brasa é uma cafeteria artesanal. Compramos o café direto de pequenos
+            produtores, torramos em lotes pequenos e servimos cada xícara com carinho.
+          </p>
+          <p>
+            Nosso objetivo é mostrar que um café bom não precisa ser caro, e que cada grão
+            tem uma história para contar.
+          </p>
+        </div>
+      </div>
 
       <div class="diferenciais">
         <div class="diferencial">
@@ -66,44 +83,57 @@
   <!-- Cardápio -->
   <section class="secao secao-clara" id="cardapio">
     <div class="container">
-      <h2>Cardápio</h2>
+      <h2 class="titulo-centro">Cardápio</h2>
+      <p class="subtitulo">Bebidas e lanches preparados na hora</p>
 
       <div class="cards">
         <div class="card">
-          <span class="icone">☕</span>
-          <h3>Espresso</h3>
-          <p>Café forte com notas de chocolate.</p>
-          <span class="preco">R$ 7,00</span>
+          <img src="img/espresso.jpg" alt="Xícara de café espresso">
+          <div class="card-texto">
+            <h3>Espresso</h3>
+            <p>Café forte com notas de chocolate.</p>
+            <span class="preco">R$ 7,00</span>
+          </div>
         </div>
         <div class="card">
-          <span class="icone">🥛</span>
-          <h3>Cappuccino</h3>
-          <p>Espresso com leite vaporizado e cacau.</p>
-          <span class="preco">R$ 13,00</span>
+          <img src="img/cappuccino.jpg" alt="Cappuccino com desenho na espuma">
+          <div class="card-texto">
+            <h3>Cappuccino</h3>
+            <p>Espresso com leite vaporizado e cacau.</p>
+            <span class="preco">R$ 13,00</span>
+          </div>
         </div>
         <div class="card">
-          <span class="icone">🧊</span>
-          <h3>Café gelado</h3>
-          <p>Café coado gelado com leite e calda de caramelo.</p>
-          <span class="preco">R$ 14,00</span>
+          <img src="img/cafe-gelado.jpg" alt="Copo de café gelado com leite">
+          <div class="card-texto">
+            <h3>Café gelado</h3>
+            <p>Café coado gelado com leite e calda de caramelo.</p>
+            <span class="preco">R$ 14,00</span>
+          </div>
         </div>
         <div class="card">
-          <span class="icone">🍰</span>
-          <h3>Bolo de fubá</h3>
-          <p>Receita caseira, servido morno.</p>
-          <span class="preco">R$ 11,00</span>
+          <img src="img/bolo.jpg" alt="Pedaço de bolo de fubá">
+          <div class="card-texto">
+            <h3>Bolo de fubá</h3>
+            <p>Receita caseira, servido morno.</p>
+            <span class="preco">R$ 11,00</span>
+          </div>
         </div>
         <div class="card">
-          <span class="icone">🧀</span>
-          <h3>Pão de queijo</h3>
-          <p>Porção com 6 unidades, feito na hora.</p>
-          <span class="preco">R$ 10,00</span>
+          <img src="img/pao-de-queijo.jpg" alt="Pães de queijo no prato">
+          <div class="card-texto">
+            <h3>Pão de queijo</h3>
+            <p>Porção com 6 unidades, feito na hora.</p>
+            <span class="preco">R$ 10,00</span>
+          </div>
         </div>
         <div class="card">
-          <span class="icone">🍪</span>
-          <h3>Cookie</h3>
-          <p>Cookie de chocolate com pedaços de café.</p>
-          <span class="preco">R$ 8,00</span>
+          <img src="img/cookie.jpg" alt="Cookies de chocolate">
+          <div class="card-texto">
+            <h3>Cookie</h3>
+            <p>Cookie de chocolate com pedaços de café.</p>
+            <span class="preco">R$ 8,00</span>
+          </div>
         </div>
       </div>
     </div>
@@ -112,30 +142,34 @@
   <!-- Depoimentos -->
   <section class="secao" id="depoimentos">
     <div class="container">
-      <h2>O que os clientes dizem</h2>
+      <h2 class="titulo-centro">O que os clientes dizem</h2>
+      <p class="subtitulo">Avaliações de quem já passou por aqui</p>
 
       <div class="depoimentos">
         <div class="depoimento">
+          <span class="estrelas">★★★★★</span>
           <p>"Melhor cappuccino da cidade, sempre que passo aqui eu peço um."</p>
-          <span>Mariana S.</span>
+          <span class="cliente">Mariana S.</span>
         </div>
         <div class="depoimento">
+          <span class="estrelas">★★★★★</span>
           <p>"Lugar muito bom pra estudar, o pão de queijo é sensacional."</p>
-          <span>Lucas R.</span>
+          <span class="cliente">Lucas R.</span>
         </div>
         <div class="depoimento">
+          <span class="estrelas">★★★★☆</span>
           <p>"Atendimento excelente e o café é muito saboroso. Recomendo!"</p>
-          <span>Fernanda P.</span>
+          <span class="cliente">Fernanda P.</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Contato -->
-  <section class="secao secao-clara" id="contato">
+  <section class="secao secao-escura" id="contato">
     <div class="container contato">
       <div class="contato-info">
-        <h2>Contato</h2>
+        <h2>Vem tomar um café com a gente</h2>
         <p>📍 Rua das Torras, 123 - Centro</p>
         <p>🕗 Segunda a sábado, das 7h às 19h</p>
         <p>📞 (11) 99999-0000</p>
@@ -154,6 +188,7 @@
   <!-- Rodapé -->
   <footer class="rodape">
     <p>© 2026 Grão &amp; Brasa. Projeto acadêmico, marca fictícia.</p>
+    <p class="creditos">Fotos: Unsplash</p>
   </footer>
 
   <!-- Botão de voltar ao topo -->
