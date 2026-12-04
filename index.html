@@ -18,6 +18,7 @@
       <nav class="menu" id="menu">
         <a href="#sobre">Sobre</a>
         <a href="#cardapio">Cardápio</a>
+        <a href="#depoimentos">Depoimentos</a>
         <a href="#contato">Contato</a>
       </nav>
     </div>
@@ -29,6 +30,7 @@
       <h1>Café de verdade, feito sem pressa.</h1>
       <p>Grãos especiais torrados toda semana e preparados na hora.</p>
       <a href="#cardapio" class="botao">Ver cardápio</a>
+      <a href="#contato" class="botao botao-contorno">Fale conosco</a>
     </div>
   </section>
 
@@ -40,6 +42,24 @@
         A Grão &amp; Brasa é uma cafeteria artesanal. Compramos o café direto de pequenos
         produtores, torramos em lotes pequenos e servimos cada xícara com carinho.
       </p>
+
+      <div class="diferenciais">
+        <div class="diferencial">
+          <span class="icone">🌱</span>
+          <h3>Grãos selecionados</h3>
+          <p>Café especial comprado direto de produtores de Minas Gerais.</p>
+        </div>
+        <div class="diferencial">
+          <span class="icone">🔥</span>
+          <h3>Torra artesanal</h3>
+          <p>Torramos o café toda semana para ele chegar fresco na xícara.</p>
+        </div>
+        <div class="diferencial">
+          <span class="icone">🏠</span>
+          <h3>Ambiente aconchegante</h3>
+          <p>Espaço tranquilo para estudar, trabalhar ou conversar.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -50,29 +70,76 @@
 
       <div class="cards">
         <div class="card">
+          <span class="icone">☕</span>
           <h3>Espresso</h3>
           <p>Café forte com notas de chocolate.</p>
           <span class="preco">R$ 7,00</span>
         </div>
         <div class="card">
+          <span class="icone">🥛</span>
           <h3>Cappuccino</h3>
           <p>Espresso com leite vaporizado e cacau.</p>
           <span class="preco">R$ 13,00</span>
         </div>
         <div class="card">
+          <span class="icone">🧊</span>
+          <h3>Café gelado</h3>
+          <p>Café coado gelado com leite e calda de caramelo.</p>
+          <span class="preco">R$ 14,00</span>
+        </div>
+        <div class="card">
+          <span class="icone">🍰</span>
           <h3>Bolo de fubá</h3>
           <p>Receita caseira, servido morno.</p>
           <span class="preco">R$ 11,00</span>
+        </div>
+        <div class="card">
+          <span class="icone">🧀</span>
+          <h3>Pão de queijo</h3>
+          <p>Porção com 6 unidades, feito na hora.</p>
+          <span class="preco">R$ 10,00</span>
+        </div>
+        <div class="card">
+          <span class="icone">🍪</span>
+          <h3>Cookie</h3>
+          <p>Cookie de chocolate com pedaços de café.</p>
+          <span class="preco">R$ 8,00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section class="secao" id="depoimentos">
+    <div class="container">
+      <h2>O que os clientes dizem</h2>
+
+      <div class="depoimentos">
+        <div class="depoimento">
+          <p>"Melhor cappuccino da cidade, sempre que passo aqui eu peço um."</p>
+          <span>Mariana S.</span>
+        </div>
+        <div class="depoimento">
+          <p>"Lugar muito bom pra estudar, o pão de queijo é sensacional."</p>
+          <span>Lucas R.</span>
+        </div>
+        <div class="depoimento">
+          <p>"Atendimento excelente e o café é muito saboroso. Recomendo!"</p>
+          <span>Fernanda P.</span>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Contato -->
-  <section class="secao" id="contato">
-    <div class="container">
-      <h2>Contato</h2>
-      <p>Rua das Torras, 123 · Seg a sáb, das 7h às 19h</p>
+  <section class="secao secao-clara" id="contato">
+    <div class="container contato">
+      <div class="contato-info">
+        <h2>Contato</h2>
+        <p>📍 Rua das Torras, 123 - Centro</p>
+        <p>🕗 Segunda a sábado, das 7h às 19h</p>
+        <p>📞 (11) 99999-0000</p>
+      </div>
 
       <form class="formulario" id="formulario">
         <input type="text" id="nome" placeholder="Seu nome">
@@ -88,6 +155,9 @@
   <footer class="rodape">
     <p>© 2026 Grão &amp; Brasa. Projeto acadêmico, marca fictícia.</p>
   </footer>
+
+  <!-- Botão de voltar ao topo -->
+  <a href="#inicio" class="topo" id="botaoTopo">↑</a>
 
   <script src="js/script.js"></script>
 </body>
